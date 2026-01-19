@@ -1,0 +1,154 @@
+/* 基础清理 */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, "Microsoft YaHei", sans-serif;
+  line-height: 1.6;
+  background: #f6f7fb;
+  color: #222;
+}
+
+/* 页面容器 */
+header, main, footer {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+/* 顶部 */
+header {
+  padding-top: 28px;
+}
+
+header h1 {
+  margin: 0 0 6px 0;
+  font-size: 28px;
+}
+
+header p {
+  margin: 0 0 12px 0;
+  color: #555;
+}
+
+/* 导航链接 */
+nav a {
+  text-decoration: none;
+  color: #0b5bd3;
+  margin-right: 10px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* 卡片区块 */
+section {
+  background: #fff;
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin: 14px 0;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+}
+
+section h2 {
+  margin-top: 0;
+}
+
+/* 作品卡片（article） */
+article {
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin: 10px 0;
+}
+
+article h3 {
+  margin: 0 0 6px 0;
+  font-size: 18px;
+}
+
+footer {
+  color: #666;
+  padding-bottom: 28px;
+}
+header {
+  background: transparent;
+}
+
+nav {
+  margin-top: 8px;
+  padding: 10px 12px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+}
+.cards{
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+}
+.card article{
+flex: 1 1 320px;
+}
+.log-form {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.log-form input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.log-form button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  background: #0b5bd3;
+  color: white;
+  cursor: pointer;
+}
+
+.log-form button:hover {
+  opacity: 0.9;
+}
+
+#logList {
+  margin-top: 12px;
+  padding-left: 0;
+  list-style: none;
+}
+
+.log-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.del-btn {
+  border: none;
+  background: #eee;
+  border-radius: 6px;
+  padding: 4px 8px;
+  cursor: pointer;
+}
+.log-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.log-item span {
+  flex: 1;
+}

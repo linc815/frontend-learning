@@ -1,0 +1,9 @@
+body {
+  font-family: Arial, "Microsoft YaHei", sans-serif;
+  padding: 40px;
+}
+
+button {
+  padding: 10px 16px;
+  cursor: pointer;
+}

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>我的前端作业主页 · Week1</title>
+  <link rel="stylesheet" href="./style.css"/>
+</head>
+
+
+<body>
+  <header>
+    <h1>我的前端作业主页</h1>
+    <p>寒假自学：原生 HTML / CSS / JavaScript</p>
+    <nav>
+      <a href="#goal">目标</a> |
+      <a href="#log">学习记录</a> |
+      <a href="#work">作品</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="goal">
+      <h2>本周目标</h2>
+      <ul>
+        <li>会写网页结构（HTML）</li>
+        <li>会做基础布局与样式（CSS）</li>
+        <li>会加一个小交互（JS）</li>
+      </ul>
+    </section>
+
+    <section id="log">
+      <h2>学习记录</h2>
+
+      <div class="log-form">
+       <input id="logInput" type="text" placeholder="例如：Day3 完成 Flex 两列卡片" />
+       <button id="addBtn">添加</button>
+      </div>
+
+      <ul id="logList"></ul>
+    </section>
+
+    <section id="work">
+      <h2>作品展示</h2>
+    <div class="cards">
+      <article>
+        <h3>作品 1：Week0 按钮弹窗页</h3>
+        <p>我已经能用 Live Server 跑网页，并把 JS 拆分到 app.js。</p>
+      </article>
+
+      <article>
+        <h3>作品 2：待完成</h3>
+        <p>本周将完成一个更像网站的作业主页。</p>
+      </article>
+    </div>  
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 木木 · 联系方式：待补充</p>
+  </footer>
+  <script src="./app.js"></script>
+</body>
+</html>
